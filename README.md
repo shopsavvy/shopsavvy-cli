@@ -7,9 +7,10 @@ Price comparison from your terminal. Search products, compare prices across reta
 ### Homebrew (macOS/Linux)
 
 ```bash
-brew tap shopsavvy/shopsavvy
-brew install shopsavvy
+brew install shopsavvy/shopsavvy/shopsavvy
 ```
+
+The fully qualified name taps `shopsavvy/shopsavvy` and trusts just this formula in one step, which Homebrew 6+ requires for third-party taps.
 
 ### Download Binary
 
