@@ -2,3 +2,4 @@ node_modules/
 dist/
 shopsavvy
 *.tgz
+.DS_Store
