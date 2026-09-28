@@ -12,7 +12,7 @@
     "build:all": "bun build --compile --target=bun-darwin-arm64 src/cli.ts --outfile dist/shopsavvy-darwin-arm64 && bun build --compile --target=bun-darwin-x64 src/cli.ts --outfile dist/shopsavvy-darwin-x64 && bun build --compile --target=bun-linux-x64 src/cli.ts --outfile dist/shopsavvy-linux-x64"
   },
   "dependencies": {
-    "@shopsavvy/sdk": "latest"
+    "@shopsavvy/sdk": "^1.0.2"
   },
   "keywords": ["shopsavvy", "price-comparison", "cli", "shopping", "deals"],
   "license": "MIT",
